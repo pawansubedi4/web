@@ -1,0 +1,87 @@
+header{
+    width: 100%;
+    height:100px;
+    border :2px solid aqua;
+    display: flex;
+    justify-content: space-between;/*we can use this replacement of float left and right */
+    background-color: white;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+}
+logo,img{
+    height:100px;
+    /* float: left;   */
+}
+
+nav{
+    font-size: 30px;
+    display: flex;
+    /* float: right;   */
+}
+nav,a{
+    color:rgb(30, 32, 32);
+    padding: 10px;
+    text-decoration: none;
+    border :2px solid aqua;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+
+}
+main{
+    height:500px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2px;
+}
+.qw{
+    height:500px;
+    width:79%;
+    border :2px solid aqua;
+}
+.pphoto{
+    width:100%;
+    height:300px;
+}
+.se{
+    width:20%;
+    border :2px solid aqua;
+    position: relative;
+    text-align: center;
+    height:500px;
+}
+.jpt{
+    border:none;
+    font-size: 25px;
+    box-shadow: none;
+}
+
+footer{
+    padding: 2px;
+    margin-top: 5px;
+    width: 100%;
+    font-size: 20px;
+    border :2px solid aqua;
+    box-shadow: 0 -10px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    height: 90px;
+}
+footer .fp {
+    width: 35%;
+    font-size: 16px;
+}
+footer section {
+    position: relative;
+    width: 100%;
+    height: 90px;
+}
+
+footer section iframe {
+    position: absolute;
+    width: 100%;
+    height: 90px;
+}
+
+
+
+
+

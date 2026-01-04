@@ -1,0 +1,25 @@
+.test{
+    background-color: bisque;
+    width: 500px;
+    height: 100%;
+    background-image: url(../media/134074280625288028.jpg);
+    color: rgb(23, 128, 220);
+    background-repeat: no-repeat;
+    background-size:cover;
+    /* background-size: contain; */
+    /* background-position:center center; */
+    background-attachment: fixed;
+}
+.test,.test1 p{
+    font-size: 20px;
+}
+
+.test1{
+    width: 50%;
+    height:400px;
+    border: 2px solid green;
+    background-image: linear-gradient(red,blue,rgb(15, 232, 87));
+    overflow: hidden;
+    /* background-image: radial-gradient(red,green,blue,white); */
+
+}

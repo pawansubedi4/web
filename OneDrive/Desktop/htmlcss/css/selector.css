@@ -1,0 +1,21 @@
+/* universal selector */
+*{
+    margin:0;
+    padding: 0;
+}
+/* type/element/tag/selector */
+h1{
+    background-color: black;
+    text-align: center;
+    color:aliceblue;
+
+}
+
+p{
+    padding: 20px; /*for all side */
+    padding: 20px 15px 10px 5px; /*20 for top 15 for right 10 for bottom 5 for left*/
+    border:1px solid yellow;
+    margin-top: 5%;
+    font-size: 30px;
+
+}
